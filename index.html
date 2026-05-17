@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ѕαкυяα иαтυяє | liya andtiyani</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      overflow-x:hidden;
+      background:linear-gradient(to bottom,#ffd6ec,#ffeef7,#ffffff);
+    }
+
+    /* SAKURA JATUH */
+    .sakura{
+      position:fixed;
+      top:-10%;
+      color:#ff69b4;
+      font-size:26px;
+      animation:fall linear infinite;
+      z-index:999;
+      opacity:0.9;
+    }
+
+    @keyframes fall{
+      0%{
+        transform:translateY(-10vh) rotate(0deg);
+      }
+
+      100%{
+        transform:translateY(110vh) rotate(360deg);
+      }
+    }
+
+    /* HERO */
+    .hero{
+      height:100vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+      url('foto1.jpg');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+      padding:20px;
+      position:relative;
+    }
+
+    .hero-content{
+      animation:fade 2s ease;
+    }
+
+    /* JUDUL */
+    .hero h1{
+
+      font-size:95px;
+
+      color:#ff1493;
+
+      letter-spacing:8px;
+
+      font-weight:bold;
+
+      text-transform:uppercase;
+
+      text-shadow:
+      0 0 5px #fff,
+      0 0 10px #ff69b4,
+      0 0 20px #ff1493,
+      0 0 40px #ff1493,
+      0 0 70px #ff1493;
+
+      margin-bottom:25px;
+    }
+
+    /* TEXT */
+    .hero p{
+
+      font-size:26px;
+
+      line-height:2;
+
+      max-width:850px;
+
+      color:#ffffff;
+
+      font-weight:700;
+
+      text-shadow:
+      0 0 5px #000,
+      0 0 10px #000,
+      0 0 20px #000;
+
+      background:rgba(0,0,0,0.45);
+
+      padding:25px;
+
+      border-radius:25px;
+
+      border:2px solid #ff69b4;
+
+      backdrop-filter:blur(8px);
+    }
+
+    /* UKIRAN */
+    .ukiran{
+
+      margin-top:35px;
+
+      display:inline-block;
+
+      padding:20px 55px;
+
+      border-radius:60px;
+
+      background:
+      linear-gradient(rgba(255,20,147,0.35),rgba(255,20,147,0.35)),
+      url('foto2.jpg');
+
+      background-size:cover;
+      background-position:center;
+
+      border:3px solid #ff69b4;
+
+      color:#ffffff;
+
+      font-size:38px;
+
+      letter-spacing:6px;
+
+      font-weight:bold;
+
+      font-family:cursive;
+
+      text-shadow:
+      0 0 5px #000,
+      0 0 10px #ff69b4,
+      0 0 20px #ff1493;
+
+      box-shadow:
+      0 0 20px #ff69b4,
+      0 0 40px #ff1493;
+
+      animation:glow 2s infinite alternate;
+    }
+
+    @keyframes glow{
+
+      from{
+        box-shadow:
+        0 0 15px #ff69b4,
+        0 0 30px #ff1493;
+      }
+
+      to{
+        box-shadow:
+        0 0 30px #ff69b4,
+        0 0 60px #ff1493;
+      }
+    }
+
+    /* CONTAINER */
+    .container{
+      padding:100px 8%;
+    }
+
+    /* CARD */
+    .card{
+      position:relative;
+      margin-bottom:90px;
+      border-radius:35px;
+      overflow:hidden;
+      box-shadow:0 15px 40px rgba(0,0,0,0.3);
+      transition:0.5s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      height:550px;
+      object-fit:cover;
+      display:block;
+    }
+
+    /* OVERLAY */
+    .overlay{
+      position:absolute;
+      inset:0;
+
+      background:linear-gradient(to top,
+      rgba(0,0,0,0.85),
+      rgba(0,0,0,0.2),
+      transparent);
+
+      display:flex;
+      align-items:flex-end;
+
+      padding:45px;
+    }
+
+    .overlay-text{
+      color:white;
+      max-width:700px;
+    }
+
+    .overlay-text h2{
+
+      font-size:52px;
+
+      margin-bottom:20px;
+
+      color:#ff4da6;
+
+      text-shadow:
+      0 0 5px #fff,
+      0 0 10px #ff1493,
+      0 0 20px #ff1493;
+    }
+
+    .overlay-text p{
+
+      font-size:24px;
+
+      line-height:1.9;
+
+      font-weight:700;
+
+      color:#ffffff;
+
+      text-shadow:
+      0 0 5px #000,
+      0 0 10px #000,
+      0 0 20px #000;
+    }
+
+    /* FOOTER */
+    footer{
+
+      background:#ffb6d9;
+
+      padding:40px;
+
+      text-align:center;
+
+      color:#8a004f;
+
+      font-size:22px;
+
+      letter-spacing:4px;
+
+      font-weight:bold;
+
+      text-shadow:
+      0 0 5px #fff;
+    }
+
+    /* ANIMATION */
+    @keyframes fade{
+
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+
+      .hero h1{
+        font-size:48px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .ukiran{
+        font-size:24px;
+        padding:16px 30px;
+      }
+
+      .card img{
+        height:350px;
+      }
+
+      .overlay{
+        padding:25px;
+      }
+
+      .overlay-text h2{
+        font-size:32px;
+      }
+
+      .overlay-text p{
+        font-size:18px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- SAKURA -->
+  <div class="sakura" style="left:5%; animation-duration:10s;">🌸</div>
+  <div class="sakura" style="left:18%; animation-duration:14s;">🌸</div>
+  <div class="sakura" style="left:35%; animation-duration:11s;">🌸</div>
+  <div class="sakura" style="left:50%; animation-duration:16s;">🌸</div>
+  <div class="sakura" style="left:67%; animation-duration:12s;">🌸</div>
+  <div class="sakura" style="left:82%; animation-duration:15s;">🌸</div>
+  <div class="sakura" style="left:95%; animation-duration:9s;">🌸</div>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>ѕαкυяα иαтυяє</h1>
+
+      <p>
+        “Keindahan bunga sakura selalu membawa
+        ketenangan dan kebahagiaan.
+        Angin yang lembut dan kelopak yang jatuh
+        menciptakan suasana alam yang begitu indah.”
+      </p>
+
+      <div class="ukiran">
+        ✨ liya andtiyani ✨
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTENT -->
+  <section class="container">
+
+    <!-- FOTO 1 -->
+    <div class="card">
+
+      <img src="WhatsApp Image 2026-05-17 at 22.20.21.jpeg">
+
+      <div class="overlay">
+
+        <div class="overlay-text">
+
+          <h2>🌸 Sakura Pertama</h2>
+
+          <p>
+            “Bunga sakura bermekaran indah
+            ditemani cahaya langit yang tenang
+            dan udara yang begitu sejuk.”
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOTO 2 -->
+    <div class="card">
+
+      <img src="WhatsApp Image 2026-05-17 at 22.20.21 (3).jpeg">
+
+      <div class="overlay">
+
+        <div class="overlay-text">
+
+          <h2>💖 Cahaya Alam</h2>
+
+          <p>
+            “Keindahan alam selalu punya cara
+            sederhana untuk membuat hati terasa damai.”
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOTO 3 -->
+    <div class="card">
+
+      <img src="WhatsApp Image 2026-05-17 at 22.20.21 (2).jpeg">
+
+      <div class="overlay">
+
+        <div class="overlay-text">
+
+          <h2>🍃 Angin Sakura</h2>
+
+          <p>
+            “Hembusan angin membawa kelopak sakura
+            menari perlahan dengan indah.”
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOTO 4 -->
+    <div class="card">
+
+      <img src="WhatsApp Image 2026-05-17 at 22.20.21 (1).jpeg">
+
+      <div class="overlay">
+
+        <div class="overlay-text">
+
+          <h2>🌷 Alam Tenang</h2>
+
+          <p>
+            “Di bawah pepohonan sakura,
+            dunia terasa lebih damai dan penuh warna.”
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    🌸 ѕαкυяα иαтυяє • by liya andtiyani 🌸
+  </footer>
+
+</body>
+</html>
